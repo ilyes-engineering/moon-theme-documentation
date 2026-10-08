@@ -1,8 +1,23 @@
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import Link from '@docusaurus/Link';
 import styles from './changelog.module.css';
 
 const updates = [
+  {
+    date: '٦ أكتوبر ٢٠٢٦',
+    dateTime: '2026-10-06',
+    changes: [
+      {
+        type: 'تحسين',
+        title: 'إضافة مكوّن شبكة الروابط',
+        description:
+          'دمج مكوّن شبكة الروابط الجديد، مع إمكانية تخصيص العنوان والعنوان الفرعي والمحاذاة وصورة الفاصل وإضافة ستة روابط بصورها وعناوينها.',
+        link: '/docs/tutorial-basics/grid_links',
+        linkLabel: 'اقرأ دليل شبكة الروابط',
+      },
+    ],
+  },
   {
     date: '٥ أكتوبر ٢٠٢٦',
     dateTime: '2026-10-05',
@@ -12,12 +27,16 @@ const updates = [
         title: 'تحديث طريقة عرض آراء العملاء',
         description:
           'تغيير تصميم قسم آراء العملاء لعرض التقييمات في بطاقات تتحرك أفقياً.',
+        link: '/docs/tutorial-basics/testimonials',
+        linkLabel: 'اقرأ دليل آراء العملاء',
       },
       {
         type: 'إصلاح',
         title: 'تحسين ألوان أيقونات شريط التنقل السفلي',
         description:
           'إصلاح ألوان الأيقونات في شريط التنقل السفلي على الجوال لتظهر بوضوح أكبر.',
+        link: '/docs/intro',
+        linkLabel: 'تصفّح دليل القالب',
       },
     ],
   },
@@ -58,6 +77,10 @@ export default function Changelog() {
                         </span>
                       </div>
                       <p>{change.description}</p>
+                      <Link className={styles.tutorialLink} to={change.link}>
+                        {change.linkLabel}
+                        <span aria-hidden="true"> ←</span>
+                      </Link>
                     </article>
                   ))}
                 </div>

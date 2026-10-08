@@ -101,6 +101,18 @@
   color: var(--ifm-color-emphasis-700);
 }
 
+.tutorialLink {
+  display: inline-block;
+  margin-top: 0.9rem;
+  color: var(--ifm-color-primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tutorialLink:hover {
+  text-decoration: underline;
+}
+
 .badge {
   flex: 0 0 auto;
   padding: 0.2rem 0.6rem;
