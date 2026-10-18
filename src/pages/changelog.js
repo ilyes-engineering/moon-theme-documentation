@@ -5,6 +5,20 @@ import styles from './changelog.module.css';
 
 const updates = [
   {
+    date: '١٨ أكتوبر ٢٠٢٦',
+    dateTime: '2026-10-18',
+    changes: [
+      {
+        type: 'تحسين',
+        title: 'إضافة دليل مكوّن البنرات المميزة',
+        description:
+          'شرح إعداد صور البنرات ونصوصها ومواضعها، وتخصيص الصور الإضافية وخيارات عرض الشرائح وتأثيرات الانتقال.',
+        link: '/docs/tutorial-basics/special-banner',
+        linkLabel: 'اقرأ دليل البنرات المميزة',
+      },
+    ],
+  },
+  {
     date: '٦ أكتوبر ٢٠٢٦',
     dateTime: '2026-10-06',
     changes: [
