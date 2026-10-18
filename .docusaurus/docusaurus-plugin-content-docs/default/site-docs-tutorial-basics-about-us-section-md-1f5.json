@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/about-us-section",
+  "title": "محتوى تعريفي",
+  "description": "about us section",
+  "source": "@site/docs/tutorial-basics/about-us-section.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/about-us-section",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/about-us-section",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/about-us-section.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "مكونات الصفحة الرئيسية",
+    "permalink": "/moon-theme-documentation/docs/category/مكونات-الصفحة-الرئيسية"
+  },
+  "next": {
+    "title": "بانرات متحركة",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/banners-slider"
+  }
+}

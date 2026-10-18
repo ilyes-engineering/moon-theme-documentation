@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/descriptive",
+  "title": "العنصر الوصفي",
+  "description": "about us section",
+  "source": "@site/docs/tutorial-basics/descriptive.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/descriptive",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/descriptive",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/descriptive.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "الماركات التجارية",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/brands"
+  },
+  "next": {
+    "title": "عنصر التخفيضات",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/discount-section"
+  }
+}

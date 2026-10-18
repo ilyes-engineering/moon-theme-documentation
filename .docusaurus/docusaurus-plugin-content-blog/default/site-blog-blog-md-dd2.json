@@ -1,0 +1,20 @@
+{
+  "permalink": "/moon-theme-documentation/blog/blog",
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/blog/blog.md",
+  "source": "@site/blog/blog.md",
+  "title": "مقدمة مدونة",
+  "description": "بسم الله الرحمن الرحيم",
+  "date": "2026-02-24T15:07:30.000Z",
+  "tags": [],
+  "readingTime": 0.58,
+  "hasTruncateMarker": false,
+  "authors": [],
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "unlisted": false,
+  "nextItem": {
+    "title": "moon-theme-blog",
+    "permalink": "/moon-theme-documentation/blog/moon-theme-blog"
+  }
+}

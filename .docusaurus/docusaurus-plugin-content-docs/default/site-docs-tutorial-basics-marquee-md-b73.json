@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/marquee",
+  "title": "عنصر النص ترويجي متحرك",
+  "description": "كيفية الاستخدام",
+  "source": "@site/docs/tutorial-basics/marquee.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/marquee",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/marquee",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/marquee.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 12,
+  "frontMatter": {
+    "sidebar_position": 12
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "خرائط قوقل",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/maps"
+  },
+  "next": {
+    "title": "منتجات متحركة مع بنر جانبي",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/products-banner"
+  }
+}

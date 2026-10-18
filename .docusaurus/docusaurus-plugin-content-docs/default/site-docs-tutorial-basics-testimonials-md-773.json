@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/testimonials",
+  "title": "آراء العملاء",
+  "description": "كيفية الاستخدام",
+  "source": "@site/docs/tutorial-basics/testimonials.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/testimonials",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/testimonials",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/testimonials.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 23,
+  "frontMatter": {
+    "sidebar_position": 23
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "خطوات المتجر",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/store-steps"
+  },
+  "next": {
+    "title": "عنصر الفيديو",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/video-section"
+  }
+}

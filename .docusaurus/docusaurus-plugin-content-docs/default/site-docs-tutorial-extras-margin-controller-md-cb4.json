@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-extras/margin-controller",
+  "title": "متحكّم المسافة بين المكوّنات",
+  "description": "يتيح لك متحكّم المسافة ضبط المسافة بين مكوّنات متجرك بسهولة باستخدام شريط تمرير. حرّك المؤشر لتقليل المسافة أو زيادتها، ثم عاين النتيجة حتى تصل إلى التنسيق المناسب.",
+  "source": "@site/docs/tutorial-extras/margin-controller.md",
+  "sourceDirName": "tutorial-extras",
+  "slug": "/tutorial-extras/margin-controller",
+  "permalink": "/moon-theme-documentation/docs/tutorial-extras/margin-controller",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-extras/margin-controller.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "إعدادات هوية المتجر",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/store-identity"
+  },
+  "next": {
+    "title": "الصفحات",
+    "permalink": "/moon-theme-documentation/docs/category/الصفحات"
+  }
+}

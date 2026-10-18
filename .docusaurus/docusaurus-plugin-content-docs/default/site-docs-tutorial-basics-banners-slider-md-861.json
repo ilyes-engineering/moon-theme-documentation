@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/banners-slider",
+  "title": "بانرات متحركة",
+  "description": "قريباً",
+  "source": "@site/docs/tutorial-basics/banners-slider.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/banners-slider",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/banners-slider",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/banners-slider.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "محتوى تعريفي",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/about-us-section"
+  },
+  "next": {
+    "title": "قسم المونة",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/blog"
+  }
+}

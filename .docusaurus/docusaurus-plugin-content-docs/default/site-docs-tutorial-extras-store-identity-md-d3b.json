@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-extras/store-identity",
+  "title": "إعدادات هوية المتجر",
+  "description": "<!--",
+  "source": "@site/docs/tutorial-extras/store-identity.md",
+  "sourceDirName": "tutorial-extras",
+  "slug": "/tutorial-extras/store-identity",
+  "permalink": "/moon-theme-documentation/docs/tutorial-extras/store-identity",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-extras/store-identity.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "الإعدادات العامة",
+    "permalink": "/moon-theme-documentation/docs/category/الإعدادات-العامة"
+  },
+  "next": {
+    "title": "متحكّم المسافة بين المكوّنات",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/margin-controller"
+  }
+}

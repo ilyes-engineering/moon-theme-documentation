@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/products-slider",
+  "title": "منتجات متحركة قمر",
+  "description": "moon products slider",
+  "source": "@site/docs/tutorial-basics/products-slider.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/products-slider",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/products-slider",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/products-slider.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 14,
+  "frontMatter": {
+    "sidebar_position": 14
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "منتجات متحركة مع بنر جانبي",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/products-banner"
+  },
+  "next": {
+    "title": "روابط سريعة",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/simple-main-links"
+  }
+}

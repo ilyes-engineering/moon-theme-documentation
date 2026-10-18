@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/static-banners",
+  "title": "بانر ثابت او عدة بانرز ثابتين",
+  "description": "كيفية الاستخدام",
+  "source": "@site/docs/tutorial-basics/static-banners.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/static-banners",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/static-banners",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/static-banners.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 18,
+  "frontMatter": {
+    "sidebar_position": 18
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "عنصر التواصل الاجتماعي",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/socials"
+  },
+  "next": {
+    "title": "ارقام المتجر",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/stats"
+  }
+}

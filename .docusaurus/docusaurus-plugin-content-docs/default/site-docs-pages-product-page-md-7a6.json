@@ -1,0 +1,23 @@
+{
+  "id": "pages/product-page",
+  "title": "صفحة المنتج",
+  "description": "",
+  "source": "@site/docs/pages/product-page.md",
+  "sourceDirName": "pages",
+  "slug": "/pages/product-page",
+  "permalink": "/moon-theme-documentation/docs/pages/product-page",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/pages/product-page.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "صفحة سلة التسوق",
+    "permalink": "/moon-theme-documentation/docs/pages/cart"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/discount-section",
+  "title": "عنصر التخفيضات",
+  "description": "discount",
+  "source": "@site/docs/tutorial-basics/discount-section.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/discount-section",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/discount-section",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/discount-section.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "العنصر الوصفي",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/descriptive"
+  },
+  "next": {
+    "title": "فاصل بين العناصر",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/divider"
+  }
+}

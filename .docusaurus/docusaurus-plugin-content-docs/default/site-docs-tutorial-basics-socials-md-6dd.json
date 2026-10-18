@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/socials",
+  "title": "عنصر التواصل الاجتماعي",
+  "description": "social media",
+  "source": "@site/docs/tutorial-basics/socials.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/socials",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/socials",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/socials.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 17,
+  "frontMatter": {
+    "sidebar_position": 17
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "عنصر عرض",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/slide-show"
+  },
+  "next": {
+    "title": "بانر ثابت او عدة بانرز ثابتين",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/static-banners"
+  }
+}

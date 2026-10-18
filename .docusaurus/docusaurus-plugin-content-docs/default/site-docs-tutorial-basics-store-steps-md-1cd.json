@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/store-steps",
+  "title": "خطوات المتجر",
+  "description": "store steps",
+  "source": "@site/docs/tutorial-basics/store-steps.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/store-steps",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/store-steps",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/store-steps.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 22,
+  "frontMatter": {
+    "sidebar_position": 22
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "انجازات المتجر وتاريخه",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/store-history"
+  },
+  "next": {
+    "title": "آراء العملاء",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/testimonials"
+  }
+}

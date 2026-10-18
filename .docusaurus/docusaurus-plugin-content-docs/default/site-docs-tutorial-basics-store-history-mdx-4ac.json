@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/store-history",
+  "title": "انجازات المتجر وتاريخه",
+  "description": "Your browser does not support the video tag.",
+  "source": "@site/docs/tutorial-basics/store-history.mdx",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/store-history",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/store-history",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/store-history.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 21,
+  "frontMatter": {
+    "sidebar_position": 21
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "مميزات المتجر",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/store-features"
+  },
+  "next": {
+    "title": "خطوات المتجر",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/store-steps"
+  }
+}

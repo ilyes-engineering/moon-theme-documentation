@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/maps",
+  "title": "خرائط قوقل",
+  "description": "maps",
+  "source": "@site/docs/tutorial-basics/maps.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/maps",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/maps",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/maps.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 11,
+  "frontMatter": {
+    "sidebar_position": 11
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "صانع الروابط السريعة",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/main-links-builder"
+  },
+  "next": {
+    "title": "عنصر النص ترويجي متحرك",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/marquee"
+  }
+}

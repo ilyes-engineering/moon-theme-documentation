@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/slide-show",
+  "title": "عنصر عرض",
+  "description": "Your browser does not support the video tag.",
+  "source": "@site/docs/tutorial-basics/slide-show.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/slide-show",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/slide-show",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/slide-show.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 16,
+  "frontMatter": {
+    "sidebar_position": 16
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "روابط سريعة",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/simple-main-links"
+  },
+  "next": {
+    "title": "عنصر التواصل الاجتماعي",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/socials"
+  }
+}

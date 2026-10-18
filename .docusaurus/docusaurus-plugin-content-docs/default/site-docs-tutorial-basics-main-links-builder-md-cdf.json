@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/main-links-builder",
+  "title": "صانع الروابط السريعة",
+  "description": "main links builder",
+  "source": "@site/docs/tutorial-basics/main-links-builder.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/main-links-builder",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/main-links-builder",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/main-links-builder.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 10,
+  "frontMatter": {
+    "sidebar_position": 10
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "منتجات ثابتة",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/fixed-products"
+  },
+  "next": {
+    "title": "خرائط قوقل",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/maps"
+  }
+}

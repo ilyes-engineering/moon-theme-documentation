@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/tab-fixed-products",
+  "title": "منتجات ثابتة بتبويبات",
+  "description": "النتيجة النهائية لمكوّن المنتجات الثابتة بتبويبات",
+  "source": "@site/docs/tutorial-basics/tab-fixed-products.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/tab-fixed-products",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/tab-fixed-products",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/tab-fixed-products.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 25,
+  "frontMatter": {
+    "sidebar_position": 25
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "عنصر الفيديو",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/video-section"
+  },
+  "next": {
+    "title": "grid_links",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/grid_links"
+  }
+}

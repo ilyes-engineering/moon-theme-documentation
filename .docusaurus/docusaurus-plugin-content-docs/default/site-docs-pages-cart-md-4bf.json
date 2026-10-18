@@ -1,0 +1,27 @@
+{
+  "id": "pages/cart",
+  "title": "صفحة سلة التسوق",
+  "description": "",
+  "source": "@site/docs/pages/cart.md",
+  "sourceDirName": "pages",
+  "slug": "/pages/cart",
+  "permalink": "/moon-theme-documentation/docs/pages/cart",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/pages/cart.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "صفحة العلامة التجارية",
+    "permalink": "/moon-theme-documentation/docs/pages/brand-single"
+  },
+  "next": {
+    "title": "صفحة المنتج",
+    "permalink": "/moon-theme-documentation/docs/pages/product-page"
+  }
+}

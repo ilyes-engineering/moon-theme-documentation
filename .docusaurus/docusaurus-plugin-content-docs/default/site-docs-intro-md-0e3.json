@@ -1,0 +1,23 @@
+{
+  "id": "intro",
+  "title": "مقدمة الدليل",
+  "description": "بسم الله الرحمن الرحيم",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/moon-theme-documentation/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "مكونات الصفحة الرئيسية",
+    "permalink": "/moon-theme-documentation/docs/category/مكونات-الصفحة-الرئيسية"
+  }
+}

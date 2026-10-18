@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/stats",
+  "title": "ارقام المتجر",
+  "description": "store numbers",
+  "source": "@site/docs/tutorial-basics/stats.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/stats",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/stats",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/stats.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 19,
+  "frontMatter": {
+    "sidebar_position": 19
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "بانر ثابت او عدة بانرز ثابتين",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/static-banners"
+  },
+  "next": {
+    "title": "مميزات المتجر",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/store-features"
+  }
+}

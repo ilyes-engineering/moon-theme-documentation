@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/blog",
+  "title": "قسم المونة",
+  "description": "قريباً",
+  "source": "@site/docs/tutorial-basics/blog.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/blog",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/blog",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/blog.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "بانرات متحركة",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/banners-slider"
+  },
+  "next": {
+    "title": "الماركات التجارية",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/brands"
+  }
+}

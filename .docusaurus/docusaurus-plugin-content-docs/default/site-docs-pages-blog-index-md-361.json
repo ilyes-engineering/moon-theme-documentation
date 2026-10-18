@@ -1,0 +1,27 @@
+{
+  "id": "pages/blog-index",
+  "title": "صفحة المدونات",
+  "description": "",
+  "source": "@site/docs/pages/blog-index.md",
+  "sourceDirName": "pages",
+  "slug": "/pages/blog-index",
+  "permalink": "/moon-theme-documentation/docs/pages/blog-index",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/pages/blog-index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "الصفحات",
+    "permalink": "/moon-theme-documentation/docs/category/الصفحات"
+  },
+  "next": {
+    "title": "صفحة المدونة",
+    "permalink": "/moon-theme-documentation/docs/pages/blog-single"
+  }
+}

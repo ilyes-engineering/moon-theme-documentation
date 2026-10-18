@@ -1,0 +1,24 @@
+{
+  "id": "tutorial-basics/special-banner",
+  "title": "بنرات متحركة مميزة",
+  "description": "يتيح لك مكوّن البنرات المميزة تخصيص البنرات بالكامل، مع كل الأدوات والخيارات التي تحتاجها لعرض منتجات متجرك وعروضه بطريقة جذابة.",
+  "source": "@site/docs/tutorial-basics/special-banner.mdx",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/special-banner",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/special-banner",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/special-banner.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "grid_links",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/grid_links"
+  },
+  "next": {
+    "title": "الإعدادات العامة",
+    "permalink": "/moon-theme-documentation/docs/category/الإعدادات-العامة"
+  }
+}

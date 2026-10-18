@@ -1,0 +1,27 @@
+{
+  "id": "pages/brand-index",
+  "title": "صفحة العلامات التجارية",
+  "description": "",
+  "source": "@site/docs/pages/brand-index.md",
+  "sourceDirName": "pages",
+  "slug": "/pages/brand-index",
+  "permalink": "/moon-theme-documentation/docs/pages/brand-index",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/pages/brand-index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "صفحة المدونة",
+    "permalink": "/moon-theme-documentation/docs/pages/blog-single"
+  },
+  "next": {
+    "title": "صفحة العلامة التجارية",
+    "permalink": "/moon-theme-documentation/docs/pages/brand-single"
+  }
+}

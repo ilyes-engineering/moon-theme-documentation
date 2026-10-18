@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/divider",
+  "title": "فاصل بين العناصر",
+  "description": "divider",
+  "source": "@site/docs/tutorial-basics/divider.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/divider",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/divider",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/divider.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "sidebar_position": 7
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "عنصر التخفيضات",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/discount-section"
+  },
+  "next": {
+    "title": "الأسئلة المتداولة",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/faq"
+  }
+}

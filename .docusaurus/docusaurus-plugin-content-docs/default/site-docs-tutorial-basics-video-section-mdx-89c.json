@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/video-section",
+  "title": "عنصر الفيديو",
+  "description": "قريباً",
+  "source": "@site/docs/tutorial-basics/video-section.mdx",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/video-section",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/video-section",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/video-section.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 24,
+  "frontMatter": {
+    "sidebar_position": 24
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "آراء العملاء",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/testimonials"
+  },
+  "next": {
+    "title": "منتجات ثابتة بتبويبات",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/tab-fixed-products"
+  }
+}

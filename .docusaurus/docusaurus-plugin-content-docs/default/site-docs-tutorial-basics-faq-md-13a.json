@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/faq",
+  "title": "الأسئلة المتداولة",
+  "description": "faq",
+  "source": "@site/docs/tutorial-basics/faq.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/faq",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/faq",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/faq.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "فاصل بين العناصر",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/divider"
+  },
+  "next": {
+    "title": "منتجات ثابتة",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/fixed-products"
+  }
+}

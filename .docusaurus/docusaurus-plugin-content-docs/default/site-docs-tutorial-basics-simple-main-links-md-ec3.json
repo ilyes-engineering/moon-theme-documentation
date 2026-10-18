@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/simple-main-links",
+  "title": "روابط سريعة",
+  "description": "main links",
+  "source": "@site/docs/tutorial-basics/simple-main-links.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/simple-main-links",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/simple-main-links",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/simple-main-links.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 15,
+  "frontMatter": {
+    "sidebar_position": 15
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "منتجات متحركة قمر",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/products-slider"
+  },
+  "next": {
+    "title": "عنصر عرض",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/slide-show"
+  }
+}
