@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-extras/side-coupon",
+  "title": "القسيمة الجانبية",
+  "description": "حوّل العروض إلى فرصة تسويقية بارزة! تتيح لك القسيمة الجانبية عرض خصم ورمز ترويجي داخل متجرك، ليتمكن الزائر من ملاحظة العرض ومعرفة تفاصيله بسرعة. خصّص نص القسيمة وألوانها ومدة صلاحيتها لتنسجم مع حملتك وهوية متجرك.",
+  "source": "@site/docs/tutorial-extras/side-coupon.md",
+  "sourceDirName": "tutorial-extras",
+  "slug": "/tutorial-extras/side-coupon",
+  "permalink": "/moon-theme-documentation/docs/tutorial-extras/side-coupon",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-extras/side-coupon.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "متحكّم المسافة بين المكوّنات",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/margin-controller"
+  },
+  "next": {
+    "title": "contact-icons",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/contact-icons"
+  }
+}

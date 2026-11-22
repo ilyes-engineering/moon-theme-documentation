@@ -1,0 +1,56 @@
+{
+  "permalink": "/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon",
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/blog/2026-11-22-marketing-tools-moon.md",
+  "source": "@site/blog/2026-11-22-marketing-tools-moon.md",
+  "title": "من أول إعلان إلى آخر لحظة في العرض: أدوات قمر التسويقية",
+  "description": "اكتشف أدوات Moon التسويقية على سلة: الشريط العلوي، النص المتحرك، النافذة الترويجية، القسيمة الجانبية، وحدث القسيمة.",
+  "date": "2026-11-22T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": false,
+      "label": "قالب Moon",
+      "permalink": "/moon-theme-documentation/blog/tags/moon",
+      "description": "أخبار وأدلة حول قالب Moon لمتاجر سلة"
+    },
+    {
+      "inline": false,
+      "label": "التسويق",
+      "permalink": "/moon-theme-documentation/blog/tags/marketing",
+      "description": "أدوات وأفكار تسويقية للمتاجر الإلكترونية"
+    },
+    {
+      "inline": false,
+      "label": "سلة",
+      "permalink": "/moon-theme-documentation/blog/tags/salla",
+      "description": "محتوى مخصص لمتاجر منصة سلة"
+    }
+  ],
+  "readingTime": 4.41,
+  "hasTruncateMarker": true,
+  "authors": [
+    {
+      "name": "Binary Moon",
+      "title": "Software Company",
+      "url": "https://binarymoon.tech",
+      "key": "Theme Developer",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "title": "من أول إعلان إلى آخر لحظة في العرض: أدوات قمر التسويقية",
+    "authors": [
+      "Theme Developer"
+    ],
+    "tags": [
+      "moon",
+      "marketing",
+      "salla"
+    ],
+    "description": "اكتشف أدوات Moon التسويقية على سلة: الشريط العلوي، النص المتحرك، النافذة الترويجية، القسيمة الجانبية، وحدث القسيمة."
+  },
+  "unlisted": false,
+  "nextItem": {
+    "title": "مقدمة مدونة",
+    "permalink": "/moon-theme-documentation/blog/blog"
+  }
+}

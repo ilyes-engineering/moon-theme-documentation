@@ -1,0 +1,24 @@
+{
+  "id": "tutorial-extras/popup-promo",
+  "title": "popup-promo",
+  "description": "---",
+  "source": "@site/docs/tutorial-extras/popup-promo.mdx",
+  "sourceDirName": "tutorial-extras",
+  "slug": "/tutorial-extras/popup-promo",
+  "permalink": "/moon-theme-documentation/docs/tutorial-extras/popup-promo",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-extras/popup-promo.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "contact-icons",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/contact-icons"
+  },
+  "next": {
+    "title": "الصفحات",
+    "permalink": "/moon-theme-documentation/docs/category/الصفحات"
+  }
+}

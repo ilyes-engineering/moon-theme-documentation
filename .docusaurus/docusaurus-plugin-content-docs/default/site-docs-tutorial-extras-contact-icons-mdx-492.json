@@ -1,0 +1,24 @@
+{
+  "id": "tutorial-extras/contact-icons",
+  "title": "contact-icons",
+  "description": "---",
+  "source": "@site/docs/tutorial-extras/contact-icons.mdx",
+  "sourceDirName": "tutorial-extras",
+  "slug": "/tutorial-extras/contact-icons",
+  "permalink": "/moon-theme-documentation/docs/tutorial-extras/contact-icons",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-extras/contact-icons.mdx",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "القسيمة الجانبية",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/side-coupon"
+  },
+  "next": {
+    "title": "popup-promo",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/popup-promo"
+  }
+}
