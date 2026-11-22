@@ -5,6 +5,28 @@ import styles from './changelog.module.css';
 
 const updates = [
   {
+    date: '٢٢ نوفمبر ٢٠٢٦',
+    dateTime: '2026-11-22',
+    changes: [
+      {
+        type: 'تحسين',
+        title: 'إضافة دليل النافذة الترويجية',
+        description:
+          'دليل عربي لإعداد النافذة الترويجية، وإضافة الصورة والروابط والوسوم وتاريخ انتهاء العرض، مع فيديوهات الشرح والمعاينة.',
+        link: '/docs/tutorial-extras/popup-promo',
+        linkLabel: 'اقرأ دليل النافذة الترويجية',
+      },
+      {
+        type: 'تحسين',
+        title: 'إضافة دليل أيقونات التواصل',
+        description:
+          'شرح تفعيل أيقونتي واتساب والبريد الإلكتروني وإعداد بيانات التواصل، مع صورة الإعدادات وفيديو توضيحي.',
+        link: '/docs/tutorial-extras/contact-icons',
+        linkLabel: 'اقرأ دليل أيقونات التواصل',
+      },
+    ],
+  },
+  {
     date: '١٨ أكتوبر ٢٠٢٦',
     dateTime: '2026-10-18',
     changes: [

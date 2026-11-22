@@ -17,3 +17,18 @@ hola:
   label: Hola
   permalink: /hola
   description: Hola tag description
+
+moon:
+  label: قالب Moon
+  permalink: /moon
+  description: أخبار وأدلة حول قالب Moon لمتاجر سلة
+
+marketing:
+  label: التسويق
+  permalink: /marketing
+  description: أدوات وأفكار تسويقية للمتاجر الإلكترونية
+
+salla:
+  label: سلة
+  permalink: /salla
+  description: محتوى مخصص لمتاجر منصة سلة
