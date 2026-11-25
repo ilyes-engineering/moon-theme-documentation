@@ -23,5 +23,5 @@ sidebar_position: 1
 يمكنكم التواصل مع الدعم الفني على القنوات التالية:
 
 
-- الواتس اب: 966538036577+
-- الايميل: ilyes.chaabane.dev@gmail.com
+- الواتس اب:216 56 939 453+
+- الايميل: contact@binarymoon.tech
