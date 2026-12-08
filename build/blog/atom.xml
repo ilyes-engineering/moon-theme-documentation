@@ -2,11 +2,83 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ilyes-engineering.github.io/moon-theme-documentation/blog</id>
     <title>قمر | moon Blog</title>
-    <updated>2026-02-24T15:07:30.000Z</updated>
+    <updated>2026-11-22T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://ilyes-engineering.github.io/moon-theme-documentation/blog"/>
     <subtitle>قمر | moon Blog</subtitle>
     <icon>https://ilyes-engineering.github.io/moon-theme-documentation/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[من أول إعلان إلى آخر لحظة في العرض: أدوات قمر التسويقية]]></title>
+        <id>https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon</id>
+        <link href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon"/>
+        <updated>2026-11-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[اكتشف أدوات Moon التسويقية على سلة: الشريط العلوي، النص المتحرك، النافذة الترويجية، القسيمة الجانبية، وحدث القسيمة.]]></summary>
+        <content type="html"><![CDATA[<p>في المتجر الإلكتروني، قد يصنع الإعلان الصحيح في المكان والوقت المناسبين فرقًا كبيرًا. لهذا يوفّر قالب <strong>Moon</strong> على منصة سلة مجموعة أدوات تسويقية تساعدك على لفت الانتباه إلى عروضك، وإبراز المنتجات والحملات، وتوجيه الزائر إلى الخطوة التالية — من دون أن تفقد متجرك هويته أو ترتيب صفحته.</p>
+<p>تعرّف في هذا المقال على خمس طرق مختلفة للتواصل مع زوارك: <strong>الشريط العلوي</strong>، و<strong>النص المتحرك</strong>، و<strong>النافذة الترويجية</strong>، و<strong>القسيمة الجانبية</strong>، و<strong>حدث القسيمة</strong>. لكل أداة مكانها واستخدامها، ويمكنك اختيار ما يلائم هدف حملتك.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ابدأ-بالرسالة-المناسبة">ابدأ بالرسالة المناسبة<a href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon#%D8%A7%D8%A8%D8%AF%D8%A3-%D8%A8%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9" class="hash-link" aria-label="ارتباط مباشر بالعنوان ابدأ بالرسالة المناسبة" title="ارتباط مباشر بالعنوان ابدأ بالرسالة المناسبة">​</a></h2>
+<p>قبل تفعيل أي أداة، حدّد ما تريد من الزائر أن يفعله: هل تريد إخباره بشحن مجاني؟ تعريفه بمنتج جديد؟ منحه رمز خصم؟ أم تشجيعه على اغتنام عرض محدود؟ اكتب رسالة قصيرة وواضحة، ثم اربطها بصفحة أو منتج يطابق الوعد الذي تقدّمه.</p>
+<p>تساعدك الأدوات التالية على إيصال الرسالة بطرق مختلفة، بدءًا من شريط مستمر أعلى الموقع وصولًا إلى نافذة ترويجية بارزة.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="١-الشريط-العلوي-إعلان-حاضر-في-أعلى-المتجر">١. الشريط العلوي: إعلان حاضر في أعلى المتجر<a href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon#%D9%A1-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B7-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%8A-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%AD%D8%A7%D8%B6%D8%B1-%D9%81%D9%8A-%D8%A3%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1" class="hash-link" aria-label="ارتباط مباشر بالعنوان ١. الشريط العلوي: إعلان حاضر في أعلى المتجر" title="ارتباط مباشر بالعنوان ١. الشريط العلوي: إعلان حاضر في أعلى المتجر">​</a></h2>
+<p>يظهر <strong>الشريط العلوي</strong> أعلى صفحات المتجر، ويمكن استخدامه للإعلان عن معلومة مهمة أو عرض عام، مثل:</p>
+<ul>
+<li>شحن مجاني عند الوصول إلى حد معين.</li>
+<li>عرض لفترة محدودة أو خصم على مجموعة من المنتجات.</li>
+<li>موعد انتهاء حملة موسمية.</li>
+<li>تنبيه عن خدمة أو ميزة جديدة في المتجر.</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="الشريط العلوي في متجر يستخدم قالب Moon" src="https://ilyes-engineering.github.io/moon-theme-documentation/assets/images/topbar-12a9ab5538dc18c6020f9cd8c43e025f.png" width="1405" height="124" class="img_ev3q"></p>
+<p>اجعل النص موجزًا حتى يتمكن الزائر من قراءته سريعًا. وإذا كان الشريط يتيح إضافة رابط، وجّهه إلى صفحة العرض أو التصنيف المعني بدلًا من ترك العميل يبحث عنه بنفسه.</p>
+<p><strong>مثال:</strong> «استمتعوا بالشحن المجاني على طلباتكم ابتداءً من ٢٥٠ ريالًا».</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="٢-النص-المتحرك-رسالة-مرنة-داخل-الصفحة-الرئيسية">٢. النص المتحرك: رسالة مرنة داخل الصفحة الرئيسية<a href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon#%D9%A2-%D8%A7%D9%84%D9%86%D8%B5-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%B1%D9%83-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%85%D8%B1%D9%86%D8%A9-%D8%AF%D8%A7%D8%AE%D9%84-%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9" class="hash-link" aria-label="ارتباط مباشر بالعنوان ٢. النص المتحرك: رسالة مرنة داخل الصفحة الرئيسية" title="ارتباط مباشر بالعنوان ٢. النص المتحرك: رسالة مرنة داخل الصفحة الرئيسية">​</a></h2>
+<p>يتيح لك <strong>النص المتحرك (Marquee)</strong> عرض عبارة تتحرك داخل صفحة المتجر. وعلى عكس الشريط العلوي الذي يبقى في أعلى المتجر، يمكنك وضع هذا العنصر في موضع مناسب ضمن <strong>الصفحة الرئيسية</strong>، مثل قرب البانرات أو بين الأقسام.</p>
+<p><img decoding="async" loading="lazy" alt="النص المتحرك داخل الصفحة الرئيسية" src="https://ilyes-engineering.github.io/moon-theme-documentation/assets/images/marquee-2cf8fb95b77c115478dda4839a5382f7.png" width="1404" height="347" class="img_ev3q"></p>
+<p>استخدمه لإبراز رسالة متجددة أو تكرار نقاط قصيرة تسهّل ملاحظتها أثناء التصفح، مثل أسماء مجموعات جديدة أو مزايا الشراء أو عبارة مرتبطة بحملة جارية.</p>
+<p><strong>نصيحة:</strong> لا تضع نصًا طويلًا جدًا في حركة مستمرة. اختر عبارة قصيرة ومباشرة، واحرص على أن تكون الحركة مريحة للقراءة وألا تنافس محتوى المنتجات على الانتباه.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="٣-النافذة-الترويجية-مساحة-أكبر-لحملتك">٣. النافذة الترويجية: مساحة أكبر لحملتك<a href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon#%D9%A3-%D8%A7%D9%84%D9%86%D8%A7%D9%81%D8%B0%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D9%88%D9%8A%D8%AC%D9%8A%D8%A9-%D9%85%D8%B3%D8%A7%D8%AD%D8%A9-%D8%A3%D9%83%D8%A8%D8%B1-%D9%84%D8%AD%D9%85%D9%84%D8%AA%D9%83" class="hash-link" aria-label="ارتباط مباشر بالعنوان ٣. النافذة الترويجية: مساحة أكبر لحملتك" title="ارتباط مباشر بالعنوان ٣. النافذة الترويجية: مساحة أكبر لحملتك">​</a></h2>
+<p>تمنحك <strong>النافذة الترويجية</strong> مساحة لعرض حملة أو منتج بصورة ورسالة وروابط واضحة. تناسب العروض التي تحتاج إلى شرح إضافي أو صورة لافتة، مثل إطلاق منتج جديد، أو تخفيض موسمي، أو مجموعة مختارة.</p>
+<p><img decoding="async" loading="lazy" alt="مثال على نافذة ترويجية في متجر Moon" src="https://ilyes-engineering.github.io/moon-theme-documentation/assets/images/promo-popup-fa3c8ab7fc6bb6a356cb586533d592be.png" width="1005" height="564" class="img_ev3q"></p>
+<p>لإعدادها، فعّل الميزات التسويقية من خيارات التصميم، ثم فعّل النافذة الترويجية. أضف الصورة المطلوبة، واكتب عنوانًا وفقرة وصفية، ثم أضف الوسوم مفصولة بفواصل. يمكنك أيضًا تحديد تاريخ انتهاء العرض، وإضافة رابط للصورة وعنوان ورابط للزر حتى يصل الزائر بسهولة إلى الوجهة المطلوبة.</p>
+<p>تظهر النافذة <strong>ثلاث مرات فقط لكل زائر</strong>: مرة في زيارته الأولى ومرتين إضافيتين بعدها. لذلك اختر رسالة تستحق المساحة، ووجّه الزر إلى صفحة العرض أو المنتج المرتبط بها.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="٤-القسيمة-الجانبية-اجعل-رمز-الخصم-سهل-الملاحظة">٤. القسيمة الجانبية: اجعل رمز الخصم سهل الملاحظة<a href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon#%D9%A4-%D8%A7%D9%84%D9%82%D8%B3%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D9%86%D8%A8%D9%8A%D8%A9-%D8%A7%D8%AC%D8%B9%D9%84-%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D8%AE%D8%B5%D9%85-%D8%B3%D9%87%D9%84-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A9" class="hash-link" aria-label="ارتباط مباشر بالعنوان ٤. القسيمة الجانبية: اجعل رمز الخصم سهل الملاحظة" title="ارتباط مباشر بالعنوان ٤. القسيمة الجانبية: اجعل رمز الخصم سهل الملاحظة">​</a></h2>
+<p>تظهر <strong>القسيمة الجانبية</strong> إلى جانب محتوى المتجر، لتبقى تفاصيل الخصم ورمزه واضحة للزائر أثناء استكشافه للصفحة. وهي مناسبة عندما تريد إبراز كود خصم أو دعوة العميل إلى الاستفادة من عرض محدد.</p>
+<p><img decoding="async" loading="lazy" alt="القسيمة الجانبية ورمز الخصم في متجر Moon" src="https://ilyes-engineering.github.io/moon-theme-documentation/assets/images/side-coupon-962be1b64da779782ffadd61a72a3340.png" width="1408" height="806" class="img_ev3q"></p>
+<p>عند إعداد القسيمة، أضف:</p>
+<ol>
+<li><strong>عنوانًا قصيرًا</strong> يلفت الانتباه، مثل «هدية بانتظارك».</li>
+<li><strong>نسبة الخصم</strong> التي يقدمها العرض.</li>
+<li><strong>رمز القسيمة</strong> المطابق للرمز المفعّل في متجرك.</li>
+<li><strong>تاريخ انتهاء الصلاحية</strong> لتوضيح مدة العرض.</li>
+<li><strong>لون النص ولون الخلفية</strong> بما ينسجم مع هوية المتجر ويحافظ على وضوح القراءة.</li>
+</ol>
+<p>راجع الرمز والتاريخ قبل الحفظ، وتأكد من أن العرض الفعلي يطابق المعلومات التي يراها العميل.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="٥--coupon-event-حدث-القسيمة-أضف-إحساسًا-بموعد-العرض">٥.  (Coupon Event) حدث القسيمة: أضف إحساسًا بموعد العرض<a href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon#%D9%A5--coupon-event-%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D9%82%D8%B3%D9%8A%D9%85%D8%A9-%D8%A3%D8%B6%D9%81-%D8%A5%D8%AD%D8%B3%D8%A7%D8%B3%D9%8B%D8%A7-%D8%A8%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D8%B6" class="hash-link" aria-label="ارتباط مباشر بالعنوان ٥.  (Coupon Event) حدث القسيمة: أضف إحساسًا بموعد العرض" title="ارتباط مباشر بالعنوان ٥.  (Coupon Event) حدث القسيمة: أضف إحساسًا بموعد العرض">​</a></h2>
+<p>يجمع <strong>حدث القسيمة</strong> بين رسالة العرض ومؤقّت تنازلي، ويمكن استخدامه في موضع مناسب داخل <strong>الصفحة الرئيسية</strong>. يساعد المؤقّت على توضيح الوقت المتبقي للعرض، بينما يعرّف النص والزر الزائر بما يمكنه الاستفادة منه.</p>
+<p><img decoding="async" loading="lazy" alt="حدث قسيمة مع مؤقّت تنازلي داخل الصفحة الرئيسية" src="https://ilyes-engineering.github.io/moon-theme-documentation/assets/images/coupon-event-34051e1b5a405594496e6b7f71cf5112.png" width="1307" height="208" class="img_ev3q"></p>
+<p>يمكنك تخصيص رسالة الحدث وزره ليرشدا الزائر إلى العرض أو المنتجات المرتبطة به. اختر تاريخًا ووقتًا صحيحين لنهاية الحملة، واستخدم هذه الأداة فقط عندما يكون للعرض موعد انتهاء حقيقي؛ فالوضوح يبني ثقة العميل.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="كيف-تختار-الأداة-الأنسب">كيف تختار الأداة الأنسب؟<a href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon#%D9%83%D9%8A%D9%81-%D8%AA%D8%AE%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%86%D8%B3%D8%A8" class="hash-link" aria-label="ارتباط مباشر بالعنوان كيف تختار الأداة الأنسب؟" title="ارتباط مباشر بالعنوان كيف تختار الأداة الأنسب؟">​</a></h2>
+<table><thead><tr><th>هدفك</th><th>الأداة المقترحة</th></tr></thead><tbody><tr><td>إعلان مختصر يظهر أعلى المتجر</td><td>الشريط العلوي</td></tr><tr><td>تكرار رسالة قصيرة في موضع تختاره بالصفحة الرئيسية</td><td>النص المتحرك</td></tr><tr><td>تقديم حملة بصورة ونص وزر</td><td>النافذة الترويجية</td></tr><tr><td>إبقاء رمز الخصم ظاهرًا بجانب محتوى المتجر</td><td>القسيمة الجانبية</td></tr><tr><td>إبراز عرض مؤقت مع وقت متبقٍ</td><td>حدث القسيمة</td></tr></tbody></table>
+<p>ليس من الضروري تشغيل جميع الأدوات في الوقت نفسه. اختر ما يخدم الحملة، ووزّع العناصر داخل الصفحة الرئيسية بحيث تبقى المنتجات والمعلومات المهمة سهلة التصفح.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="حوّل-الرسالة-إلى-تجربة-متكاملة">حوّل الرسالة إلى تجربة متكاملة<a href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon#%D8%AD%D9%88%D9%91%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%A5%D9%84%D9%89-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9" class="hash-link" aria-label="ارتباط مباشر بالعنوان حوّل الرسالة إلى تجربة متكاملة" title="ارتباط مباشر بالعنوان حوّل الرسالة إلى تجربة متكاملة">​</a></h2>
+<p>تظهر الحملة بشكل أكثر انسجامًا عندما تتكامل رسائلها: أخبر الزائر بالعرض في الشريط العلوي، ثم اعرض تفاصيله في موضع مناسب من الصفحة الرئيسية، ووجّهه إلى رابط واضح. وإذا استخدمت قسيمة، فتأكد من تطابق رمزها ونسبة الخصم وتاريخها في جميع المواضع.</p>
+<p>قبل إطلاق الحملة، راجع هذه النقاط:</p>
+<ul>
+<li>هل الرسالة قصيرة ومفهومة من النظرة الأولى؟</li>
+<li>هل يصل الرابط إلى المنتج أو صفحة العرض الصحيحة؟</li>
+<li>هل رمز القسيمة ونسبة الخصم وتاريخ الانتهاء متطابقة؟</li>
+<li>هل الألوان والنصوص واضحة على الهاتف والكمبيوتر؟</li>
+<li>هل عدد العناصر التسويقية مناسب، أم أن كثرتها ستشتت الزائر؟</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="ابدأ-بخطوة-بسيطة">ابدأ بخطوة بسيطة<a href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/2026/11/22/marketing-tools-moon#%D8%A7%D8%A8%D8%AF%D8%A3-%D8%A8%D8%AE%D8%B7%D9%88%D8%A9-%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9" class="hash-link" aria-label="ارتباط مباشر بالعنوان ابدأ بخطوة بسيطة" title="ارتباط مباشر بالعنوان ابدأ بخطوة بسيطة">​</a></h2>
+<p>اختر أداة واحدة تتوافق مع هدفك، واكتب رسالة مباشرة، ثم عاين شكلها في متجرك على الهاتف والكمبيوتر. بعد ذلك يمكنك تجربة أداة أخرى عند الحاجة، مع متابعة تفاعل العملاء مع الحملة.</p>
+<p>مع أدوات <strong>Moon</strong> التسويقية، يمكنك تقديم عروضك بأسلوب يناسب تصميم متجرك — من رسالة متحركة خفيفة إلى نافذة ترويجية أو قسيمة بموعد انتهاء واضح.</p>]]></content>
+        <author>
+            <name>Binary Moon</name>
+            <uri>https://binarymoon.tech</uri>
+        </author>
+        <category label="قالب Moon" term="قالب Moon"/>
+        <category label="التسويق" term="التسويق"/>
+        <category label="سلة" term="سلة"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[مقدمة مدونة]]></title>
         <id>https://ilyes-engineering.github.io/moon-theme-documentation/blog/blog</id>
@@ -18,12 +90,5 @@
 <p>يتميز قالب moon بتصميمه العصري والبسيط، المستوحى من أحدث اتجاهات متاجر التجميل العالمية. يجمع هذا الثيم بين الأناقة والكفاءة، ويمنح متجرك تجربة مستخدم احترافية تشبه تلك التي تقدمها أكبر العلامات التجارية في هذا المجال.</p>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="لماذا-قمر">لماذا قمر؟<a href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/blog#%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D9%85%D8%B1" class="hash-link" aria-label="ارتباط مباشر بالعنوان لماذا قمر؟" title="ارتباط مباشر بالعنوان لماذا قمر؟">​</a></h2>
 <p>لأننا ندرك أن التميز في واجهة المتجر يعكس هوية علامتك التجارية، فقد تم تطوير moon ليكون متوافقًا تمامًا مع احتياجات متاجر الموضة والتجميل. تصميمه المتجاوب، مكوناته المتعددة، وسرعته العالية، تجعل منه خيارًا مثاليًا لكل من يسعى إلى تقديم تجربة تسوق فريدة ومتميزة.</p>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[moon-theme-blog]]></title>
-        <id>https://ilyes-engineering.github.io/moon-theme-documentation/blog/moon-theme-blog</id>
-        <link href="https://ilyes-engineering.github.io/moon-theme-documentation/blog/moon-theme-blog"/>
-        <updated>2026-02-24T15:07:30.000Z</updated>
-        <summary type="html"><![CDATA[<!-- ---]]></summary>
     </entry>
 </feed>
