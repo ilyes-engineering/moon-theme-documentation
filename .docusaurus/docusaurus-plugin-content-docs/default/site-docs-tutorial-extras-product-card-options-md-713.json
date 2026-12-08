@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-extras/product-card-options",
+  "title": "خيارات المنتج في البطاقة",
+  "description": "اختصر الطريق إلى السلة! تتيح لك ميزة خيارات المنتج في البطاقة عرض ألوان المنتج ومقاساته مباشرة في بطاقته، ليختار العميل ما يناسبه ويضيفه إلى السلة من دون فتح صفحة المنتج.",
+  "source": "@site/docs/tutorial-extras/product-card-options.md",
+  "sourceDirName": "tutorial-extras",
+  "slug": "/tutorial-extras/product-card-options",
+  "permalink": "/moon-theme-documentation/docs/tutorial-extras/product-card-options",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-extras/product-card-options.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "القسيمة الجانبية",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/side-coupon"
+  },
+  "next": {
+    "title": "المعاينة السريعة لصور المنتج",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/product-quick-view"
+  }
+}

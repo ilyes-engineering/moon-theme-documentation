@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-extras/product-quick-view",
+  "title": "المعاينة السريعة لصور المنتج",
+  "description": "دع العميل يتصفح صور المنتج بنظرة واحدة! تضيف المعاينة السريعة أيقونة عين إلى بطاقة المنتج، تفتح نافذة أنيقة تعرض صور المنتج وتفاصيله الأساسية من دون مغادرة الصفحة.",
+  "source": "@site/docs/tutorial-extras/product-quick-view.mdx",
+  "sourceDirName": "tutorial-extras",
+  "slug": "/tutorial-extras/product-quick-view",
+  "permalink": "/moon-theme-documentation/docs/tutorial-extras/product-quick-view",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-extras/product-quick-view.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "sidebar_position": 7
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "خيارات المنتج في البطاقة",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/product-card-options"
+  },
+  "next": {
+    "title": "زر واتساب والبريد الإلكتروني",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/whatsapp-email"
+  }
+}

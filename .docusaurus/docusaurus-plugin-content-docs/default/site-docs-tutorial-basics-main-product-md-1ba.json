@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-basics/main-product",
+  "title": "المنتج الرئيسي",
+  "description": "سلّط الضوء على منتج واحد في صفحتك الرئيسية! يعرض مكوّن المنتج الرئيسي منتجًا تختاره بكل تفاصيله: معرض صوره، واسمه، وسعره، ووصفه، مع زر للإضافة إلى السلة مباشرة من الصفحة الرئيسية.",
+  "source": "@site/docs/tutorial-basics/main-product.md",
+  "sourceDirName": "tutorial-basics",
+  "slug": "/tutorial-basics/main-product",
+  "permalink": "/moon-theme-documentation/docs/tutorial-basics/main-product",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-basics/main-product.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 27,
+  "frontMatter": {
+    "sidebar_position": 27
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "منتجات ثابتة بتبويبات",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/tab-fixed-products"
+  },
+  "next": {
+    "title": "grid_links",
+    "permalink": "/moon-theme-documentation/docs/tutorial-basics/grid_links"
+  }
+}

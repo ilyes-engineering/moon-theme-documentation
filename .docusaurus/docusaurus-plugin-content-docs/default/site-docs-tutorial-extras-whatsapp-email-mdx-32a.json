@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-extras/whatsapp-email",
+  "title": "زر واتساب والبريد الإلكتروني",
+  "description": "كن على بُعد ضغطة واحدة من عملائك! يضيف زر واتساب وزر البريد الإلكتروني أيقونتين عائمتين تظهران في كل صفحات المتجر، ليتواصل معك الزائر متى احتاج إلى مساعدة.",
+  "source": "@site/docs/tutorial-extras/whatsapp-email.mdx",
+  "sourceDirName": "tutorial-extras",
+  "slug": "/tutorial-extras/whatsapp-email",
+  "permalink": "/moon-theme-documentation/docs/tutorial-extras/whatsapp-email",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/ilyes-engineering/moon-theme-documentation/edit/main/docs/tutorial-extras/whatsapp-email.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "المعاينة السريعة لصور المنتج",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/product-quick-view"
+  },
+  "next": {
+    "title": "contact-icons",
+    "permalink": "/moon-theme-documentation/docs/tutorial-extras/contact-icons"
+  }
+}
