@@ -5,6 +5,44 @@ import styles from './changelog.module.css';
 
 const updates = [
   {
+    date: '٨ ديسمبر ٢٠٢٦',
+    dateTime: '2026-12-08',
+    changes: [
+      {
+        type: 'تحسين',
+        title: 'إضافة مكوّن المنتج الرئيسي',
+        description:
+          'مكوّن جديد في الصفحة الرئيسية يعرض منتجًا مختارًا مع معرض صوره وسعره ووصفه وزر الإضافة إلى السلة.',
+        link: '/docs/tutorial-basics/main-product',
+        linkLabel: 'اقرأ دليل المنتج الرئيسي',
+      },
+      {
+        type: 'تحسين',
+        title: 'خيارات المنتج في البطاقة',
+        description:
+          'عرض ألوان المنتج ومقاساته في بطاقته ليختار العميل قبل الإضافة إلى السلة، مع تحديث السعر بحسب الاختيار.',
+        link: '/docs/tutorial-extras/product-card-options',
+        linkLabel: 'اقرأ دليل خيارات المنتج',
+      },
+      {
+        type: 'تحسين',
+        title: 'المعاينة السريعة لصور المنتج',
+        description:
+          'أيقونة عين في بطاقة المنتج تفتح نافذة تعرض صور المنتج وسعره من دون مغادرة الصفحة.',
+        link: '/docs/tutorial-extras/product-quick-view',
+        linkLabel: 'اقرأ دليل المعاينة السريعة',
+      },
+      {
+        type: 'تحسين',
+        title: 'زر واتساب والبريد الإلكتروني',
+        description:
+          'شرح تفعيل الزرين العائمين في كل صفحات المتجر وإعداد روابطهما، مع فيديو توضيحي.',
+        link: '/docs/tutorial-extras/whatsapp-email',
+        linkLabel: 'اقرأ دليل زر واتساب والبريد',
+      },
+    ],
+  },
+  {
     date: '٢٢ نوفمبر ٢٠٢٦',
     dateTime: '2026-11-22',
     changes: [
