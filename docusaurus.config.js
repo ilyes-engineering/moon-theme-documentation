@@ -11,8 +11,8 @@ const config = {
     v4: true,
   },
 
-  url: 'https://ilyes-engineering.github.io',
-  baseUrl: '/moon-theme-documentation/',
+  url: 'https://moon-theme-doc.ovh',
+  baseUrl: '/',
 
   organizationName: 'ilyes-engineering',
   projectName: 'moon-theme-documentation',
